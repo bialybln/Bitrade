@@ -1,0 +1,144 @@
+/*
+  Localizable.strings
+  BitTrade
+  Polish (pl-PL) localization
+*/
+
+// MARK: - Tab Bar
+"tab.futures" = "Futures";
+"tab.spot" = "Spot";
+"tab.trades" = "Transakcje";
+"tab.balance" = "Bilans";
+"tab.statistics" = "Statystyki";
+"tab.feed" = "Feed";
+"tab.goals" = "Cele";
+"tab.settings" = "Ustawienia";
+"tab.simulation" = "Symulacja";
+"tab.calculator" = "Kalkulator";
+"tab.market" = "Rynek";
+
+// MARK: - Common
+"common.save" = "Zapisz";
+"common.cancel" = "Anuluj";
+"common.delete" = "Usuń";
+"common.edit" = "Edytuj";
+"common.done" = "Gotowe";
+"common.close" = "Zamknij";
+"common.confirm" = "Potwierdź";
+"common.add" = "Dodaj";
+"common.refresh" = "Odśwież";
+"common.loading" = "Ładowanie...";
+"common.error" = "Błąd";
+"common.success" = "Sukces";
+
+// MARK: - Futures
+"futures.title" = "Kalkulator Futures";
+"futures.symbol" = "Symbol";
+"futures.entry" = "Cena wejścia";
+"futures.size" = "Wielkość";
+"futures.leverage" = "Dźwignia";
+"futures.stopLoss" = "Stop Loss";
+"futures.takeProfit" = "Take Profit";
+"futures.calculate" = "Oblicz";
+"futures.addToHistory" = "Dodaj do historii";
+"futures.risk" = "Ryzyko";
+"futures.riskReward" = "R:R";
+
+// MARK: - Spot
+"spot.title" = "Transakcje Spot";
+"spot.buy" = "Kup";
+"spot.sell" = "Sprzedaj";
+"spot.amount" = "Ilość";
+"spot.total" = "Suma";
+
+// MARK: - Trades
+"trades.title" = "Historia transakcji";
+"trades.all" = "Wszystkie";
+"trades.futures" = "Futures";
+"trades.spot" = "Spot";
+"trades.profit" = "Zysk";
+"trades.loss" = "Strata";
+"trades.filter" = "Filtruj";
+"trades.details" = "Szczegóły";
+
+// MARK: - Balance
+"balance.title" = "Bilans konta";
+"balance.currentBalance" = "Obecny bilans";
+"balance.totalProfit" = "Całkowity zysk";
+"balance.period.7days" = "7 dni";
+"balance.period.30days" = "30 dni";
+"balance.period.90days" = "90 dni";
+
+// MARK: - Statistics
+"stats.title" = "Statystyki";
+"stats.winRate" = "Win Rate";
+"stats.totalTrades" = "Liczba transakcji";
+"stats.avgRR" = "Średnie R:R";
+"stats.expectancy" = "Expectancy";
+"stats.maxDrawdown" = "Max Drawdown";
+"stats.profitFactor" = "Profit Factor";
+
+// MARK: - Feed
+"feed.title" = "Newsy";
+"feed.sources" = "Źródła";
+"feed.addRSS" = "Dodaj RSS";
+"feed.refresh" = "Odśwież";
+
+// MARK: - Goals
+"goals.title" = "Cele";
+"goals.add" = "Dodaj cel";
+"goals.progress" = "Postęp";
+"goals.deadline" = "Termin";
+"goals.habits" = "Nawyki";
+
+// MARK: - Settings
+"settings.title" = "Ustawienia";
+"settings.initialBalance" = "Saldo początkowe";
+"settings.defaultRisk" = "Domyślne ryzyko";
+"settings.currency" = "Waluta";
+"settings.theme" = "Motyw";
+"settings.faceID" = "Face ID";
+"settings.export" = "Eksportuj dane";
+"settings.import" = "Importuj dane";
+
+// MARK: - Simulation
+"simulation.title" = "Symulacja";
+"simulation.whatIf" = "Co jeśli...";
+"simulation.run" = "Uruchom symulację";
+"simulation.results" = "Wyniki";
+
+// MARK: - Calculator
+"calculator.title" = "Kalkulator";
+"calculator.fee" = "Opłaty";
+"calculator.targetPrice" = "Cena docelowa";
+"calculator.converter" = "Konwerter";
+
+// MARK: - Market
+"market.title" = "Rynek";
+"market.topMovers" = "Top Movers";
+"market.watchlist" = "Obserwowane";
+"market.allMarkets" = "Wszystkie rynki";
+"market.price" = "Cena";
+"market.change24h" = "Zmiana 24h";
+"market.marketCap" = "Kapitalizacja";
+"market.volume" = "Wolumen";
+"market.high" = "Max";
+"market.low" = "Min";
+"market.addToFavorites" = "Dodaj do ulubionych";
+"market.removeFromFavorites" = "Usuń z ulubionych";
+
+// MARK: - Intervals
+"interval.1h" = "1H";
+"interval.4h" = "4H";
+"interval.1d" = "1D";
+"interval.7d" = "7D";
+"interval.30d" = "30D";
+"interval.90d" = "90D";
+
+// MARK: - Alerts
+"alert.tradeAdded" = "Transakcja dodana";
+"alert.goalCompleted" = "Cel osiągnięty! 🎉";
+"alert.habitCompleted" = "Nawyk wykonany! ✅";
+"alert.dataExported" = "Dane wyeksportowane";
+"alert.dataImported" = "Dane zaimportowane";
+"alert.confirmDelete" = "Czy na pewno usunąć?";

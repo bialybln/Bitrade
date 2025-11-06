@@ -1,0 +1,662 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		043982A82EBBDAD90027568A /* SavePositionSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 043982A72EBBDAD50027568A /* SavePositionSheet.swift */; };
+		04BAEABF2EBBBA71000CD9BC /* SimulationResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA872EBBB059000CD9BC /* SimulationResult.swift */; };
+		04BAEAC02EBBBA75000CD9BC /* UserSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA862EBBB052000CD9BC /* UserSettings.swift */; };
+		04BAEAC12EBBBA79000CD9BC /* Coin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA852EBBB04C000CD9BC /* Coin.swift */; };
+		04BAEAC22EBBBA7D000CD9BC /* NewsArticle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA842EBBB045000CD9BC /* NewsArticle.swift */; };
+		04BAEAC32EBBBA82000CD9BC /* HabitTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA832EBBB035000CD9BC /* HabitTracker.swift */; };
+		04BAEAC42EBBBA87000CD9BC /* Goal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA822EBBB02E000CD9BC /* Goal.swift */; };
+		04BAEAC52EBBBA8B000CD9BC /* Trade.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA812EBBB027000CD9BC /* Trade.swift */; };
+		04BAEAC62EBBBA8F000CD9BC /* SpotTrade.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA802EBBB021000CD9BC /* SpotTrade.swift */; };
+		04BAEAC72EBBBA93000CD9BC /* FuturesPosition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA7F2EBBB014000CD9BC /* FuturesPosition.swift */; };
+		04BAEAC82EBBBAA7000CD9BC /* MarketViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA932EBBB104000CD9BC /* MarketViewModel.swift */; };
+		04BAEAC92EBBBAAB000CD9BC /* CalculatorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA922EBBB0FC000CD9BC /* CalculatorViewModel.swift */; };
+		04BAEACA2EBBBAAF000CD9BC /* SimulationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA912EBBB0F4000CD9BC /* SimulationViewModel.swift */; };
+		04BAEACB2EBBBAB3000CD9BC /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA902EBBB0EA000CD9BC /* SettingsViewModel.swift */; };
+		04BAEACC2EBBBAB8000CD9BC /* GoalsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA8F2EBBB0E1000CD9BC /* GoalsViewModel.swift */; };
+		04BAEACD2EBBBABC000CD9BC /* FeedViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA8E2EBBB0D9000CD9BC /* FeedViewModel.swift */; };
+		04BAEACE2EBBBAC3000CD9BC /* StatisticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA8D2EBBB0CE000CD9BC /* StatisticsViewModel.swift */; };
+		04BAEACF2EBBBAC6000CD9BC /* BalanceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA8C2EBBB0C6000CD9BC /* BalanceViewModel.swift */; };
+		04BAEAD02EBBBAC9000CD9BC /* TradesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA8B2EBBB0BF000CD9BC /* TradesViewModel.swift */; };
+		04BAEAD12EBBBACD000CD9BC /* SpotViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA8A2EBBB0B7000CD9BC /* SpotViewModel.swift */; };
+		04BAEAD22EBBBAD2000CD9BC /* FuturesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA892EBBB0B3000CD9BC /* FuturesViewModel.swift */; };
+		04BAEAD32EBBC532000CD9BC /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAB62EBBB257000CD9BC /* NotificationService.swift */; };
+		04BAEAD42EBBC536000CD9BC /* MarketService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAB52EBBB24F000CD9BC /* MarketService.swift */; };
+		04BAEAD52EBBC53B000CD9BC /* FeedService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAB42EBBB248000CD9BC /* FeedService.swift */; };
+		04BAEAD62EBBC53F000CD9BC /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAB32EBBB240000CD9BC /* DataManager.swift */; };
+		04BAEAD82EBBC73F000CD9BC /* MockData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEABD2EBBB296000CD9BC /* MockData.swift */; };
+		04BAEAD92EBBC778000CD9BC /* AnimatedButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEABB2EBBB288000CD9BC /* AnimatedButton.swift */; };
+		04BAEADA2EBBC77C000CD9BC /* GradientBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEABA2EBBB27D000CD9BC /* GradientBackground.swift */; };
+		04BAEADB2EBBC780000CD9BC /* ShimmerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAB92EBBB274000CD9BC /* ShimmerView.swift */; };
+		04BAEADC2EBBC786000CD9BC /* CustomTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAB82EBBB269000CD9BC /* CustomTextField.swift */; };
+		04BAEADD2EBBC797000CD9BC /* CoinDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAB12EBBB229000CD9BC /* CoinDetailView.swift */; };
+		04BAEADE2EBBC79C000CD9BC /* CoinCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAB02EBBB221000CD9BC /* CoinCardView.swift */; };
+		04BAEADF2EBBC7A0000CD9BC /* MarketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAAF2EBBB219000CD9BC /* MarketView.swift */; };
+		04BAEAE02EBBC7A5000CD9BC /* CalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAAD2EBBB202000CD9BC /* CalculatorView.swift */; };
+		04BAEAE12EBBC7AB000CD9BC /* SimulationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAAA2EBBB1E0000CD9BC /* SimulationView.swift */; };
+		04BAEAE22EBBC7AF000CD9BC /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAA82EBBB1D1000CD9BC /* SettingsView.swift */; };
+		04BAEAE32EBBC7B4000CD9BC /* HabitTrackerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAA62EBBB1BD000CD9BC /* HabitTrackerView.swift */; };
+		04BAEAE42EBBC7B8000CD9BC /* GoalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAA52EBBB1B7000CD9BC /* GoalsView.swift */; };
+		04BAEAE52EBBC7BD000CD9BC /* NewsCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAA32EBBB19F000CD9BC /* NewsCardView.swift */; };
+		04BAEAE62EBBC7C1000CD9BC /* FeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAA22EBBB197000CD9BC /* FeedView.swift */; };
+		04BAEAE72EBBC7C7000CD9BC /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEAA02EBBB182000CD9BC /* StatisticsView.swift */; };
+		04BAEAE82EBBC7D4000CD9BC /* BalanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA9D2EBBB15F000CD9BC /* BalanceView.swift */; };
+		04BAEAE92EBBC7DB000CD9BC /* TradeDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA9B2EBBB14D000CD9BC /* TradeDetailSheet.swift */; };
+		04BAEAEA2EBBC7E1000CD9BC /* TradesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA9A2EBBB147000CD9BC /* TradesView.swift */; };
+		04BAEAEB2EBBC7E6000CD9BC /* SpotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA982EBBB136000CD9BC /* SpotView.swift */; };
+		04BAEAEC2EBBC7EC000CD9BC /* FuturesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAEA962EBBB126000CD9BC /* FuturesView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		043982A72EBBDAD50027568A /* SavePositionSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavePositionSheet.swift; sourceTree = "<group>"; };
+		04BAEA702EBBB002000CD9BC /* BitTrade.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BitTrade.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		04BAEA7F2EBBB014000CD9BC /* FuturesPosition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuturesPosition.swift; sourceTree = "<group>"; };
+		04BAEA802EBBB021000CD9BC /* SpotTrade.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotTrade.swift; sourceTree = "<group>"; };
+		04BAEA812EBBB027000CD9BC /* Trade.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Trade.swift; sourceTree = "<group>"; };
+		04BAEA822EBBB02E000CD9BC /* Goal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Goal.swift; sourceTree = "<group>"; };
+		04BAEA832EBBB035000CD9BC /* HabitTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitTracker.swift; sourceTree = "<group>"; };
+		04BAEA842EBBB045000CD9BC /* NewsArticle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsArticle.swift; sourceTree = "<group>"; };
+		04BAEA852EBBB04C000CD9BC /* Coin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coin.swift; sourceTree = "<group>"; };
+		04BAEA862EBBB052000CD9BC /* UserSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserSettings.swift; sourceTree = "<group>"; };
+		04BAEA872EBBB059000CD9BC /* SimulationResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulationResult.swift; sourceTree = "<group>"; };
+		04BAEA892EBBB0B3000CD9BC /* FuturesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuturesViewModel.swift; sourceTree = "<group>"; };
+		04BAEA8A2EBBB0B7000CD9BC /* SpotViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotViewModel.swift; sourceTree = "<group>"; };
+		04BAEA8B2EBBB0BF000CD9BC /* TradesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TradesViewModel.swift; sourceTree = "<group>"; };
+		04BAEA8C2EBBB0C6000CD9BC /* BalanceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalanceViewModel.swift; sourceTree = "<group>"; };
+		04BAEA8D2EBBB0CE000CD9BC /* StatisticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsViewModel.swift; sourceTree = "<group>"; };
+		04BAEA8E2EBBB0D9000CD9BC /* FeedViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedViewModel.swift; sourceTree = "<group>"; };
+		04BAEA8F2EBBB0E1000CD9BC /* GoalsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsViewModel.swift; sourceTree = "<group>"; };
+		04BAEA902EBBB0EA000CD9BC /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		04BAEA912EBBB0F4000CD9BC /* SimulationViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulationViewModel.swift; sourceTree = "<group>"; };
+		04BAEA922EBBB0FC000CD9BC /* CalculatorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorViewModel.swift; sourceTree = "<group>"; };
+		04BAEA932EBBB104000CD9BC /* MarketViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketViewModel.swift; sourceTree = "<group>"; };
+		04BAEA962EBBB126000CD9BC /* FuturesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FuturesView.swift; sourceTree = "<group>"; };
+		04BAEA982EBBB136000CD9BC /* SpotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotView.swift; sourceTree = "<group>"; };
+		04BAEA9A2EBBB147000CD9BC /* TradesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TradesView.swift; sourceTree = "<group>"; };
+		04BAEA9B2EBBB14D000CD9BC /* TradeDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TradeDetailSheet.swift; sourceTree = "<group>"; };
+		04BAEA9D2EBBB15F000CD9BC /* BalanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalanceView.swift; sourceTree = "<group>"; };
+		04BAEAA02EBBB182000CD9BC /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		04BAEAA22EBBB197000CD9BC /* FeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedView.swift; sourceTree = "<group>"; };
+		04BAEAA32EBBB19F000CD9BC /* NewsCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsCardView.swift; sourceTree = "<group>"; };
+		04BAEAA52EBBB1B7000CD9BC /* GoalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsView.swift; sourceTree = "<group>"; };
+		04BAEAA62EBBB1BD000CD9BC /* HabitTrackerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitTrackerView.swift; sourceTree = "<group>"; };
+		04BAEAA82EBBB1D1000CD9BC /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		04BAEAAA2EBBB1E0000CD9BC /* SimulationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimulationView.swift; sourceTree = "<group>"; };
+		04BAEAAD2EBBB202000CD9BC /* CalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorView.swift; sourceTree = "<group>"; };
+		04BAEAAF2EBBB219000CD9BC /* MarketView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketView.swift; sourceTree = "<group>"; };
+		04BAEAB02EBBB221000CD9BC /* CoinCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinCardView.swift; sourceTree = "<group>"; };
+		04BAEAB12EBBB229000CD9BC /* CoinDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinDetailView.swift; sourceTree = "<group>"; };
+		04BAEAB32EBBB240000CD9BC /* DataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataManager.swift; sourceTree = "<group>"; };
+		04BAEAB42EBBB248000CD9BC /* FeedService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedService.swift; sourceTree = "<group>"; };
+		04BAEAB52EBBB24F000CD9BC /* MarketService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketService.swift; sourceTree = "<group>"; };
+		04BAEAB62EBBB257000CD9BC /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		04BAEAB82EBBB269000CD9BC /* CustomTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTextField.swift; sourceTree = "<group>"; };
+		04BAEAB92EBBB274000CD9BC /* ShimmerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShimmerView.swift; sourceTree = "<group>"; };
+		04BAEABA2EBBB27D000CD9BC /* GradientBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradientBackground.swift; sourceTree = "<group>"; };
+		04BAEABB2EBBB288000CD9BC /* AnimatedButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimatedButton.swift; sourceTree = "<group>"; };
+		04BAEABD2EBBB296000CD9BC /* MockData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockData.swift; sourceTree = "<group>"; };
+		04BAEABE2EBBB29C000CD9BC /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		04BAEA722EBBB002000CD9BC /* BitTrade */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BitTrade;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		04BAEA6D2EBBB002000CD9BC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		04BAEA672EBBB002000CD9BC = {
+			isa = PBXGroup;
+			children = (
+				04BAEABC2EBBB291000CD9BC /* Resources */,
+				04BAEAB72EBBB262000CD9BC /* Components */,
+				04BAEAB22EBBB236000CD9BC /* Services */,
+				04BAEA942EBBB11A000CD9BC /* Views */,
+				04BAEA882EBBB09F000CD9BC /* ViewModels */,
+				04BAEA7E2EBBB00F000CD9BC /* Models */,
+				04BAEA722EBBB002000CD9BC /* BitTrade */,
+				04BAEA712EBBB002000CD9BC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		04BAEA712EBBB002000CD9BC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEA702EBBB002000CD9BC /* BitTrade.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		04BAEA7E2EBBB00F000CD9BC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEA872EBBB059000CD9BC /* SimulationResult.swift */,
+				04BAEA862EBBB052000CD9BC /* UserSettings.swift */,
+				04BAEA852EBBB04C000CD9BC /* Coin.swift */,
+				04BAEA842EBBB045000CD9BC /* NewsArticle.swift */,
+				04BAEA832EBBB035000CD9BC /* HabitTracker.swift */,
+				04BAEA822EBBB02E000CD9BC /* Goal.swift */,
+				04BAEA812EBBB027000CD9BC /* Trade.swift */,
+				04BAEA802EBBB021000CD9BC /* SpotTrade.swift */,
+				04BAEA7F2EBBB014000CD9BC /* FuturesPosition.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		04BAEA882EBBB09F000CD9BC /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEA932EBBB104000CD9BC /* MarketViewModel.swift */,
+				04BAEA922EBBB0FC000CD9BC /* CalculatorViewModel.swift */,
+				04BAEA912EBBB0F4000CD9BC /* SimulationViewModel.swift */,
+				04BAEA902EBBB0EA000CD9BC /* SettingsViewModel.swift */,
+				04BAEA8F2EBBB0E1000CD9BC /* GoalsViewModel.swift */,
+				04BAEA8E2EBBB0D9000CD9BC /* FeedViewModel.swift */,
+				04BAEA8D2EBBB0CE000CD9BC /* StatisticsViewModel.swift */,
+				04BAEA8C2EBBB0C6000CD9BC /* BalanceViewModel.swift */,
+				04BAEA8B2EBBB0BF000CD9BC /* TradesViewModel.swift */,
+				04BAEA8A2EBBB0B7000CD9BC /* SpotViewModel.swift */,
+				04BAEA892EBBB0B3000CD9BC /* FuturesViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		04BAEA942EBBB11A000CD9BC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEAAE2EBBB211000CD9BC /* Market */,
+				04BAEAAC2EBBB1FC000CD9BC /* Calculator */,
+				04BAEAA92EBBB1DA000CD9BC /* Simulation */,
+				04BAEAA72EBBB1C7000CD9BC /* Settings */,
+				04BAEAA42EBBB1A7000CD9BC /* Goals */,
+				04BAEAA12EBBB18C000CD9BC /* Feed */,
+				04BAEA9F2EBBB178000CD9BC /* Statistics */,
+				04BAEA9C2EBBB158000CD9BC /* Balance */,
+				04BAEA992EBBB13E000CD9BC /* Trades */,
+				04BAEA972EBBB131000CD9BC /* Spot */,
+				04BAEA952EBBB120000CD9BC /* Futures */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		04BAEA952EBBB120000CD9BC /* Futures */ = {
+			isa = PBXGroup;
+			children = (
+				043982A72EBBDAD50027568A /* SavePositionSheet.swift */,
+				04BAEA962EBBB126000CD9BC /* FuturesView.swift */,
+			);
+			path = Futures;
+			sourceTree = "<group>";
+		};
+		04BAEA972EBBB131000CD9BC /* Spot */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEA982EBBB136000CD9BC /* SpotView.swift */,
+			);
+			path = Spot;
+			sourceTree = "<group>";
+		};
+		04BAEA992EBBB13E000CD9BC /* Trades */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEA9B2EBBB14D000CD9BC /* TradeDetailSheet.swift */,
+				04BAEA9A2EBBB147000CD9BC /* TradesView.swift */,
+			);
+			path = Trades;
+			sourceTree = "<group>";
+		};
+		04BAEA9C2EBBB158000CD9BC /* Balance */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEA9D2EBBB15F000CD9BC /* BalanceView.swift */,
+			);
+			path = Balance;
+			sourceTree = "<group>";
+		};
+		04BAEA9F2EBBB178000CD9BC /* Statistics */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEAA02EBBB182000CD9BC /* StatisticsView.swift */,
+			);
+			path = Statistics;
+			sourceTree = "<group>";
+		};
+		04BAEAA12EBBB18C000CD9BC /* Feed */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEAA32EBBB19F000CD9BC /* NewsCardView.swift */,
+				04BAEAA22EBBB197000CD9BC /* FeedView.swift */,
+			);
+			path = Feed;
+			sourceTree = "<group>";
+		};
+		04BAEAA42EBBB1A7000CD9BC /* Goals */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEAA62EBBB1BD000CD9BC /* HabitTrackerView.swift */,
+				04BAEAA52EBBB1B7000CD9BC /* GoalsView.swift */,
+			);
+			path = Goals;
+			sourceTree = "<group>";
+		};
+		04BAEAA72EBBB1C7000CD9BC /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEAA82EBBB1D1000CD9BC /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		04BAEAA92EBBB1DA000CD9BC /* Simulation */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEAAA2EBBB1E0000CD9BC /* SimulationView.swift */,
+			);
+			path = Simulation;
+			sourceTree = "<group>";
+		};
+		04BAEAAC2EBBB1FC000CD9BC /* Calculator */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEAAD2EBBB202000CD9BC /* CalculatorView.swift */,
+			);
+			path = Calculator;
+			sourceTree = "<group>";
+		};
+		04BAEAAE2EBBB211000CD9BC /* Market */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEAB12EBBB229000CD9BC /* CoinDetailView.swift */,
+				04BAEAB02EBBB221000CD9BC /* CoinCardView.swift */,
+				04BAEAAF2EBBB219000CD9BC /* MarketView.swift */,
+			);
+			path = Market;
+			sourceTree = "<group>";
+		};
+		04BAEAB22EBBB236000CD9BC /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEAB62EBBB257000CD9BC /* NotificationService.swift */,
+				04BAEAB52EBBB24F000CD9BC /* MarketService.swift */,
+				04BAEAB42EBBB248000CD9BC /* FeedService.swift */,
+				04BAEAB32EBBB240000CD9BC /* DataManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		04BAEAB72EBBB262000CD9BC /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEABB2EBBB288000CD9BC /* AnimatedButton.swift */,
+				04BAEABA2EBBB27D000CD9BC /* GradientBackground.swift */,
+				04BAEAB92EBBB274000CD9BC /* ShimmerView.swift */,
+				04BAEAB82EBBB269000CD9BC /* CustomTextField.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		04BAEABC2EBBB291000CD9BC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				04BAEABE2EBBB29C000CD9BC /* Localizable.strings */,
+				04BAEABD2EBBB296000CD9BC /* MockData.swift */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		04BAEA6F2EBBB002000CD9BC /* BitTrade */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04BAEA7B2EBBB002000CD9BC /* Build configuration list for PBXNativeTarget "BitTrade" */;
+			buildPhases = (
+				04BAEA6C2EBBB002000CD9BC /* Sources */,
+				04BAEA6D2EBBB002000CD9BC /* Frameworks */,
+				04BAEA6E2EBBB002000CD9BC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				04BAEA722EBBB002000CD9BC /* BitTrade */,
+			);
+			name = BitTrade;
+			packageProductDependencies = (
+			);
+			productName = BitTrade;
+			productReference = 04BAEA702EBBB002000CD9BC /* BitTrade.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		04BAEA682EBBB002000CD9BC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					04BAEA6F2EBBB002000CD9BC = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = 04BAEA6B2EBBB002000CD9BC /* Build configuration list for PBXProject "BitTrade" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 04BAEA672EBBB002000CD9BC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 04BAEA712EBBB002000CD9BC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				04BAEA6F2EBBB002000CD9BC /* BitTrade */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		04BAEA6E2EBBB002000CD9BC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		04BAEA6C2EBBB002000CD9BC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				04BAEAC42EBBBA87000CD9BC /* Goal.swift in Sources */,
+				04BAEAE02EBBC7A5000CD9BC /* CalculatorView.swift in Sources */,
+				04BAEAE62EBBC7C1000CD9BC /* FeedView.swift in Sources */,
+				04BAEAEC2EBBC7EC000CD9BC /* FuturesView.swift in Sources */,
+				04BAEACD2EBBBABC000CD9BC /* FeedViewModel.swift in Sources */,
+				04BAEAE12EBBC7AB000CD9BC /* SimulationView.swift in Sources */,
+				04BAEAD92EBBC778000CD9BC /* AnimatedButton.swift in Sources */,
+				04BAEACC2EBBBAB8000CD9BC /* GoalsViewModel.swift in Sources */,
+				04BAEAE22EBBC7AF000CD9BC /* SettingsView.swift in Sources */,
+				04BAEAEA2EBBC7E1000CD9BC /* TradesView.swift in Sources */,
+				04BAEAEB2EBBC7E6000CD9BC /* SpotView.swift in Sources */,
+				04BAEAC72EBBBA93000CD9BC /* FuturesPosition.swift in Sources */,
+				04BAEADD2EBBC797000CD9BC /* CoinDetailView.swift in Sources */,
+				04BAEADE2EBBC79C000CD9BC /* CoinCardView.swift in Sources */,
+				04BAEAC92EBBBAAB000CD9BC /* CalculatorViewModel.swift in Sources */,
+				04BAEAE42EBBC7B8000CD9BC /* GoalsView.swift in Sources */,
+				04BAEAC22EBBBA7D000CD9BC /* NewsArticle.swift in Sources */,
+				04BAEACF2EBBBAC6000CD9BC /* BalanceViewModel.swift in Sources */,
+				04BAEAE52EBBC7BD000CD9BC /* NewsCardView.swift in Sources */,
+				04BAEAE92EBBC7DB000CD9BC /* TradeDetailSheet.swift in Sources */,
+				04BAEACB2EBBBAB3000CD9BC /* SettingsViewModel.swift in Sources */,
+				04BAEACA2EBBBAAF000CD9BC /* SimulationViewModel.swift in Sources */,
+				04BAEAC02EBBBA75000CD9BC /* UserSettings.swift in Sources */,
+				04BAEADB2EBBC780000CD9BC /* ShimmerView.swift in Sources */,
+				04BAEAD62EBBC53F000CD9BC /* DataManager.swift in Sources */,
+				04BAEADF2EBBC7A0000CD9BC /* MarketView.swift in Sources */,
+				04BAEAE32EBBC7B4000CD9BC /* HabitTrackerView.swift in Sources */,
+				04BAEAD42EBBC536000CD9BC /* MarketService.swift in Sources */,
+				04BAEAC62EBBBA8F000CD9BC /* SpotTrade.swift in Sources */,
+				04BAEAC52EBBBA8B000CD9BC /* Trade.swift in Sources */,
+				04BAEADC2EBBC786000CD9BC /* CustomTextField.swift in Sources */,
+				04BAEAC82EBBBAA7000CD9BC /* MarketViewModel.swift in Sources */,
+				04BAEAC12EBBBA79000CD9BC /* Coin.swift in Sources */,
+				04BAEAE72EBBC7C7000CD9BC /* StatisticsView.swift in Sources */,
+				04BAEAC32EBBBA82000CD9BC /* HabitTracker.swift in Sources */,
+				04BAEABF2EBBBA71000CD9BC /* SimulationResult.swift in Sources */,
+				04BAEAD52EBBC53B000CD9BC /* FeedService.swift in Sources */,
+				04BAEACE2EBBBAC3000CD9BC /* StatisticsViewModel.swift in Sources */,
+				04BAEAD82EBBC73F000CD9BC /* MockData.swift in Sources */,
+				04BAEAD32EBBC532000CD9BC /* NotificationService.swift in Sources */,
+				04BAEAD02EBBBAC9000CD9BC /* TradesViewModel.swift in Sources */,
+				04BAEAE82EBBC7D4000CD9BC /* BalanceView.swift in Sources */,
+				04BAEAD12EBBBACD000CD9BC /* SpotViewModel.swift in Sources */,
+				04BAEAD22EBBBAD2000CD9BC /* FuturesViewModel.swift in Sources */,
+				04BAEADA2EBBC77C000CD9BC /* GradientBackground.swift in Sources */,
+				043982A82EBBDAD90027568A /* SavePositionSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		04BAEA792EBBB002000CD9BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = KYH2DF7582;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		04BAEA7A2EBBB002000CD9BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = KYH2DF7582;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		04BAEA7C2EBBB002000CD9BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KYH2DF7582;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = BitTradeLLC.BitTrade;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		04BAEA7D2EBBB002000CD9BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = KYH2DF7582;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = BitTradeLLC.BitTrade;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		04BAEA6B2EBBB002000CD9BC /* Build configuration list for PBXProject "BitTrade" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04BAEA792EBBB002000CD9BC /* Debug */,
+				04BAEA7A2EBBB002000CD9BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		04BAEA7B2EBBB002000CD9BC /* Build configuration list for PBXNativeTarget "BitTrade" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04BAEA7C2EBBB002000CD9BC /* Debug */,
+				04BAEA7D2EBBB002000CD9BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 04BAEA682EBBB002000CD9BC /* Project object */;
+}
